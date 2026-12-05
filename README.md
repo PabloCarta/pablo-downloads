@@ -1,91 +1,69 @@
-# PABLO · Descargas oficiales
+# PABLO · Descargas
 
-## PABLO Creativo 0.3.0 — descarga y juega directamente
+## PABLO Creativo 0.4.0 — construcción y edición
 
-**Isla Nexo 0.3.0** es un juego original para un jugador: explora una isla,
-construye y practica puntería. Se abre directamente, sin instalar el launcher,
-sin iniciar sesión y sin vincular Discord. Una vez descargado y extraído el
-paquete completo, funciona sin conexión.
+Juego individual desarrollado con código y recursos propios para recrear las
+mecánicas del creativo de Fortnite 17.00. Se abre directamente sin launcher ni
+cuenta y funciona sin conexión después de descargar y extraer el paquete.
+La réplica no requiere archivos originales. El código de desarrollo es privado.
 
-Descarga el paquete que corresponda a tu equipo desde
-[PABLO Creativo 0.3.0](https://github.com/PabloCarta/pablo-downloads/releases/tag/creative-v0.3.0):
+[Notas y descargas de Creativo 0.4.0](https://github.com/PabloCarta/pablo-downloads/releases/tag/creative-v0.4.0).
 
-| Sistema | Descarga directa | Cómo abrirlo |
+| Sistema | Descarga | Inicio |
 | --- | --- | --- |
-| Navegador de escritorio | [PabloCreative-0.3.0-Web.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.3.0/PabloCreative-0.3.0-Web.zip) | Extrae todo el ZIP y abre `PABLO-Creativo/index.html` en Chrome, Edge o Safari actualizado. No necesita Node.js ni un servidor local. |
-| Windows x64 | [PabloCreative-0.3.0-Windows-x64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.3.0/PabloCreative-0.3.0-Windows-x64.zip) | Extrae todo el ZIP y abre `PABLO Creativo.exe`. Conserva las carpetas y DLL incluidas junto al ejecutable. |
-| Linux x64 — AppImage | [PabloCreative-0.3.0-Linux-x86_64.AppImage](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.3.0/PabloCreative-0.3.0-Linux-x86_64.AppImage) | Dale permiso de ejecución desde sus propiedades y ábrelo. |
-| Linux x64 — archivo comprimido | [PabloCreative-0.3.0-Linux-x64.tar.gz](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.3.0/PabloCreative-0.3.0-Linux-x64.tar.gz) | Extrae el archivo completo y ejecuta `pablo-creative` dentro de la carpeta extraída. |
-| macOS — Apple Silicon | [PabloCreative-0.3.0-macOS-arm64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.3.0/PabloCreative-0.3.0-macOS-arm64.zip) | Extrae y abre `PABLO Creativo.app` en un Mac con chip de la serie M. |
-| macOS — Intel | [PabloCreative-0.3.0-macOS-x64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.3.0/PabloCreative-0.3.0-macOS-x64.zip) | Extrae y abre `PABLO Creativo.app` en un Mac Intel. |
+| Windows x64 | [PabloCreative-0.4.0-Windows-x64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.4.0/PabloCreative-0.4.0-Windows-x64.zip) | Extraer todo y abrir `PABLO Creativo.exe`. |
+| macOS Apple Silicon | [PabloCreative-0.4.0-macOS-arm64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.4.0/PabloCreative-0.4.0-macOS-arm64.zip) | Extraer y abrir `PABLO Creativo.app`. |
+| macOS Intel | [PabloCreative-0.4.0-macOS-x64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.4.0/PabloCreative-0.4.0-macOS-x64.zip) | Extraer y abrir `PABLO Creativo.app`. |
+| Linux x64 | [PabloCreative-0.4.0-Linux-x86_64.AppImage](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.4.0/PabloCreative-0.4.0-Linux-x86_64.AppImage) | Dar permiso de ejecución y abrir. |
+| Linux x64, alternativa | [PabloCreative-0.4.0-Linux-x64.tar.gz](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.4.0/PabloCreative-0.4.0-Linux-x64.tar.gz) | Extraer y ejecutar `pablo-creative`. |
+| Navegador de escritorio | [PabloCreative-0.4.0-Web.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.4.0/PabloCreative-0.4.0-Web.zip) | Extraer y abrir `PABLO-Creativo/index.html`. |
 
-Espera a que se prepare la isla y pulsa **JUGAR**. Puedes elegir **Explorar y
-practicar** o **Construir** en la pantalla de entrada y cambiar de modo con
-**B** durante la partida. El botón **Entrar al reto** inicia una práctica de
-puntería de 60 segundos.
+### Qué cambia
 
-### Qué incluye 0.3.0
+Cuatro piezas, paredes en bordes, construcción continua y edición con cuadrícula.
+Los huecos se atraviesan, dejan pasar disparos y se guardan. Hay confirmación,
+restauración y cancelación, pico, plano/lápiz y agacharse con colisión real.
+Se conservan isla exterior, armas propias, dianas, reto y copias JSON.
 
-- Isla con costa irregular, playas, colinas y caminos; **76 árboles, 18 rocas,
-  una casa y un granero** con puertas abiertas para explorar.
-- Personaje humano original articulado, cámara cercana al hombro durante la
-  partida y presentación frontal sobre una plataforma en la pantalla de entrada.
-- Interfaz y texturas propias renovadas. El minimapa muestra la costa, los
-  caminos y el claro donde se permite construir.
-- Paredes, suelos y rampas, con **Madera** como material inicial y hasta 400
-  piezas. El terreno y los elementos sólidos del entorno tienen colisiones.
-- **Fusil de asalto, Escopeta dispersora y Carabina de precisión**, seis dianas
-  holográficas, munición, recargas y un reto individual de 60 segundos con mejor
-  marca local.
-- Guardado local de construcciones y exportación e importación de copias JSON.
-  Se mantiene la compatibilidad con los archivos válidos de las islas de 0.1.0
-  y 0.2.0 y con la altura y los límites del claro de construcción anterior.
+### Controles
 
-### Controles de Creativo 0.3.0
-
-| Acción | Control |
+| Acción | Tecla |
 | --- | --- |
-| Moverse y mirar | WASD o flechas y ratón |
-| Saltar / correr | Espacio / Mayúsculas |
-| Activar vuelo | F |
-| Subir / bajar en vuelo | Espacio / Control |
-| Cambiar entre armas y construcción | B |
-| Fusil / escopeta / carabina, con las armas equipadas | 1 / 2 / 3 |
-| Pared / suelo / rampa, al construir | 1 / 2 / 3 |
-| Disparar / colocar pieza | Clic izquierdo |
-| Apuntar / retirar pieza | Clic derecho; mantener para apuntar |
-| Recargar / girar pieza | R |
-| Cambiar material al construir | M: madera, piedra y aleación |
-| Iniciar el reto de 60 segundos | E |
-| Pausar, guardar y abrir opciones | Esc |
+| Movimiento / mirada | WASD o flechas / ratón |
+| Saltar / correr / agacharse | Espacio / Shift / Ctrl |
+| Activar vuelo estando de pie | F |
+| Subir / bajar en vuelo | Espacio / Ctrl |
+| Construcción / equipo | B |
+| Pared / suelo / escalera / tejado | 1 / 2 / 3 / 4 en construcción |
+| Cambiar selección / equipar pico | Rueda / X |
+| Colocar / disparar / pico | Clic izquierdo |
+| Girar / recargar | R |
+| Material / apuntar | M o clic derecho / clic derecho con arma |
+| Editar / confirmar | G |
+| Seleccionar casillas | Clic o arrastrar por cuadrícula |
+| Restablecer edición | R o clic derecho, confirmar después |
+| Reto / pausa | T / Esc |
 
-Si el navegador no permite capturar el ratón, arrastra con el botón izquierdo
-para mirar. Usa **Q** para disparar, **V** para colocar una pieza y **Supr** o
-**Retroceso** para retirarla. Un doble clic en el escenario solicita de nuevo
-la captura del ratón.
+Mantener clic construye continuamente. En pausa puedes ajustar sensibilidad,
+construcción continua y confirmación de edición al soltar clic. Si falla la
+captura del ratón, arrastra para mirar; Q usa arma/pico y V coloca/selecciona.
 
-Las construcciones se guardan en el equipo. En la versión web, el almacenamiento
-puede depender del navegador y de la ubicación de la carpeta. **Exporta una
-copia desde la pausa antes de cambiar de navegador, mover la carpeta o borrar
-sus datos.** No se sincronizan islas entre cuentas ni equipos. La aplicación
-independiente utiliza su propio guardado; no importa automáticamente el del
-launcher.
+Las islas se guardan localmente; exporta un JSON antes de mover el juego o borrar
+datos. Las versiones viejas no garantizan conservar los nuevos tejados/ediciones.
+No se sincronizan islas entre equipos.
 
-### Alcance y comprobaciones
+### Alcance de esta entrega
 
-Esta entrega es **individual**. No tiene servidor de partidas, emparejamiento
-ni multijugador. Las dianas son blancos de práctica y no atacan al personaje.
+Todavía no equivale a todo Creative 17.00: mapa y modelos propios, tres armas con
+parámetros propios, patrones de edición limitados, sin dispositivos/galerías ni
+multijugador. Las paredes y suelos permiten recortes; escaleras, media anchura;
+tejados, pendientes por dos esquinas contiguas. Un paso editado no tiene aún hoja
+de puerta. Hay hasta 400 piezas en el claro central y materiales ilimitados.
 
-La presentación se inspira en el paisaje rural y la cámara en tercera persona
-del Capítulo 2, con un escenario, personaje, armas, texturas y sonidos propios.
-**No es Fortnite 17.00 ni una copia exacta de su mapa o de sus armas**. No
-contiene el cliente, el motor ni los recursos originales de Fortnite. PABLO es
-un proyecto independiente de Epic Games.
-
-Se han comprobado mediante pruebas automatizadas la geometría, la física, los
-controles y el guardado. **El renderizado y el rendimiento con una GPU real no
-se han verificado.** Consulta las notas de la release para conocer el alcance
-de las comprobaciones y las limitaciones de esta versión.
+Se comprobaron física, geometría, controles y guardado mediante pruebas;
+**el renderizado y los FPS con una GPU real no se han verificado**.
+Se necesita WebGL 2 y aceleración gráfica. Windows sin certificado de editor;
+macOS con firma ad hoc y sin notarización. Consulta las notas de versión.
 
 ## PABLO Launcher 0.4.1 — descarga separada y creativo anterior
 
@@ -95,7 +73,7 @@ para Windows x64, Linux x64, macOS Apple Silicon y macOS Intel.
 
 **Launcher 0.4.1 sigue descargando Creativo 0.1.0.** Ese paquete anterior permite
 explorar y construir; no incluye las mejoras visuales, las armas ni el reto
-descritos arriba para 0.3.0. Para jugar a 0.3.0, utiliza una de las seis descargas
+descritos arriba para 0.4.0. Para jugar a 0.4.0, utiliza una de las seis descargas
 directas de esta página. La integración de esta entrega en el launcher será
 una actualización posterior.
 
