@@ -1,29 +1,35 @@
 # PABLO · Descargas
 
-## PABLO Creativo 0.4.0 — construcción y edición
+## PABLO Creativo 0.5.0 — inventario y revisión visual
 
 Juego individual desarrollado con código y recursos propios para recrear las
 mecánicas del creativo de Fortnite 17.00. Se abre directamente sin launcher ni
 cuenta y funciona sin conexión después de descargar y extraer el paquete.
-La réplica no requiere archivos originales. El código de desarrollo es privado.
+El código de desarrollo permanece privado.
 
-[Notas y descargas de Creativo 0.4.0](https://github.com/PabloCarta/pablo-downloads/releases/tag/creative-v0.4.0).
+[Notas y descargas de Creativo 0.5.0](https://github.com/PabloCarta/pablo-downloads/releases/tag/creative-v0.5.0).
 
 | Sistema | Descarga | Inicio |
 | --- | --- | --- |
-| Windows x64 | [PabloCreative-0.4.0-Windows-x64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.4.0/PabloCreative-0.4.0-Windows-x64.zip) | Extraer todo y abrir `PABLO Creativo.exe`. |
-| macOS Apple Silicon | [PabloCreative-0.4.0-macOS-arm64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.4.0/PabloCreative-0.4.0-macOS-arm64.zip) | Extraer y abrir `PABLO Creativo.app`. |
-| macOS Intel | [PabloCreative-0.4.0-macOS-x64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.4.0/PabloCreative-0.4.0-macOS-x64.zip) | Extraer y abrir `PABLO Creativo.app`. |
-| Linux x64 | [PabloCreative-0.4.0-Linux-x86_64.AppImage](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.4.0/PabloCreative-0.4.0-Linux-x86_64.AppImage) | Dar permiso de ejecución y abrir. |
-| Linux x64, alternativa | [PabloCreative-0.4.0-Linux-x64.tar.gz](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.4.0/PabloCreative-0.4.0-Linux-x64.tar.gz) | Extraer y ejecutar `pablo-creative`. |
-| Navegador de escritorio | [PabloCreative-0.4.0-Web.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.4.0/PabloCreative-0.4.0-Web.zip) | Extraer y abrir `PABLO-Creativo/index.html`. |
+| Windows x64 | [PabloCreative-0.5.0-Windows-x64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.5.0/PabloCreative-0.5.0-Windows-x64.zip) | Extraer todo y abrir `PABLO Creativo.exe`. |
+| macOS Apple Silicon | [PabloCreative-0.5.0-macOS-arm64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.5.0/PabloCreative-0.5.0-macOS-arm64.zip) | Extraer y abrir `PABLO Creativo.app`. |
+| macOS Intel | [PabloCreative-0.5.0-macOS-x64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.5.0/PabloCreative-0.5.0-macOS-x64.zip) | Extraer y abrir `PABLO Creativo.app`. |
+| Linux x64 | [PabloCreative-0.5.0-Linux-x86_64.AppImage](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.5.0/PabloCreative-0.5.0-Linux-x86_64.AppImage) | Dar permiso de ejecución y abrir. |
+| Linux x64, alternativa | [PabloCreative-0.5.0-Linux-x64.tar.gz](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.5.0/PabloCreative-0.5.0-Linux-x64.tar.gz) | Extraer y ejecutar `pablo-creative`. |
+| Navegador de escritorio | [PabloCreative-0.5.0-Web.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/creative-v0.5.0/PabloCreative-0.5.0-Web.zip) | Extraer y abrir `PABLO-Creativo/index.html`. |
 
 ### Qué cambia
 
-Cuatro piezas, paredes en bordes, construcción continua y edición con cuadrícula.
-Los huecos se atraviesan, dejan pasar disparos y se guardan. Hay confirmación,
-restauración y cancelación, pico, plano/lápiz y agacharse con colisión real.
-Se conservan isla exterior, armas propias, dianas, reto y copias JSON.
+- Inventario con vistas CREATIVO y EQUIPO, búsqueda y filtro de rareza.
+- Cinco ranuras configurables y el pico permanente aparte. Equipar, retirar,
+  arrastrar e intercambiar cambia el equipo real y guarda el orden localmente.
+- Subfusil y pistola: cinco armas de práctica con modelos, agarres, munición y
+  recargas propias. Las miniaturas se generan a partir de esos mismos modelos.
+- Personaje revisado: silueta, pelo, ropa, bandolera, vendas, bolsillos y botas.
+- Copas de árboles asimétricas, hierba agrupada con viento, fachadas, tejados,
+  ventanas y agua costera revisadas. La calidad baja oculta el detalle fino.
+- HUD con seis casillas y estado de jugador invulnerable; doble Espacio activa
+  el vuelo. Se conservan cuatro piezas, edición, pico y construcciones guardadas.
 
 ### Controles
 
@@ -31,10 +37,13 @@ Se conservan isla exterior, armas propias, dianas, reto y copias JSON.
 | --- | --- |
 | Movimiento / mirada | WASD o flechas / ratón |
 | Saltar / correr / agacharse | Espacio / Shift / Ctrl |
-| Activar vuelo estando de pie | F |
+| Activar vuelo estando de pie | Doble Espacio en 300 ms, o F |
 | Subir / bajar en vuelo | Espacio / Ctrl |
 | Construcción / equipo | B |
+| Elegir ranura de arma | 1–5 en modo equipo |
 | Pared / suelo / escalera / tejado | 1 / 2 / 3 / 4 en construcción |
+| Inventario / cerrar inventario | I o Tab / I, Esc o Volver |
+| Ordenar ranuras | Arrastrar; también Alt + ← / → con la ranura enfocada |
 | Cambiar selección / equipar pico | Rueda / X |
 | Colocar / disparar / pico | Clic izquierdo |
 | Girar / recargar | R |
@@ -44,26 +53,34 @@ Se conservan isla exterior, armas propias, dianas, reto y copias JSON.
 | Restablecer edición | R o clic derecho, confirmar después |
 | Reto / pausa | T / Esc |
 
-Mantener clic construye continuamente. En pausa puedes ajustar sensibilidad,
-construcción continua y confirmación de edición al soltar clic. Si falla la
-captura del ratón, arrastra para mirar; Q usa arma/pico y V coloca/selecciona.
+Mantener clic construye continuamente y dispara el fusil o el subfusil.
+Escopeta, precisión y pistola requieren una pulsación por disparo. En el
+inventario, los controles del personaje se bloquean; el reloj del reto sigue.
+Reordenar o volver a equipar no rellena la munición. Tab recorre los controles.
 
-Las islas se guardan localmente; exporta un JSON antes de mover el juego o borrar
-datos. Las versiones viejas no garantizan conservar los nuevos tejados/ediciones.
-No se sincronizan islas entre equipos.
+En pausa se ajustan sensibilidad, construcción continua y confirmación de
+edición al soltar clic. Si falla la captura del ratón, arrastra para mirar;
+Q usa arma/pico y V coloca/selecciona. El jugador no recibe daño en esta isla.
 
-### Alcance de esta entrega
+Las construcciones se guardan localmente y se pueden exportar como JSON. Equipo
+y ajustes se guardan aparte en el dispositivo y no viajan en ese JSON.
+Máximo 400 piezas en el claro central y materiales ilimitados.
 
-Todavía no equivale a todo Creative 17.00: mapa y modelos propios, tres armas con
-parámetros propios, patrones de edición limitados, sin dispositivos/galerías ni
-multijugador. Las paredes y suelos permiten recortes; escaleras, media anchura;
-tejados, pendientes por dos esquinas contiguas. Un paso editado no tiene aún hoja
-de puerta. Hay hasta 400 piezas en el claro central y materiales ilimitados.
+### Estado de la recreación
 
-Se comprobaron física, geometría, controles y guardado mediante pruebas;
-**el renderizado y los FPS con una GPU real no se han verificado**.
-Se necesita WebGL 2 y aceleración gráfica. Windows sin certificado de editor;
-macOS con firma ad hoc y sin notarización. Consulta las notas de versión.
+Mapa, modelos, materiales y estadísticas de práctica propios. El catálogo aún
+no incluye todas las armas de 17.00; quedan teléfono creativo, galerías,
+dispositivos, otras variantes de edición y multijugador. No se acredita una
+equivalencia visual o funcional completa con Fortnite 17.00.
+
+Validación: 237 pruebas unitarias y 34 escenarios del controlador con DOM,
+geometría y raycasts reales; renderizador, Canvas y captura de ratón simulados.
+No se ha probado una sesión gráfica real con GPU ni medido FPS. Los paquetes
+incluyen todos sus recursos y las huellas SHA256 de descarga.
+
+El requisito de descargar el ejecutable completo, detectar que está instalado
+y abrirlo desde el launcher queda registrado para la siguiente etapa indicada
+por el propietario. Esta entrega se abre directamente.
 
 ## PABLO Launcher 0.4.1 — descarga separada y creativo anterior
 
@@ -73,7 +90,7 @@ para Windows x64, Linux x64, macOS Apple Silicon y macOS Intel.
 
 **Launcher 0.4.1 sigue descargando Creativo 0.1.0.** Ese paquete anterior permite
 explorar y construir; no incluye las mejoras visuales, las armas ni el reto
-descritos arriba para 0.4.0. Para jugar a 0.4.0, utiliza una de las seis descargas
+descritos arriba para 0.5.0. Para jugar a 0.5.0, utiliza una de las seis descargas
 directas de esta página. La integración de esta entrega en el launcher será
 una actualización posterior.
 
