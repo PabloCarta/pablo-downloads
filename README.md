@@ -1,5 +1,41 @@
 # PABLO · Descargas
 
+## PABLO Launcher 0.4.2 — descarga y abre Creativo 0.5.0
+
+El launcher descarga el **juego completo 0.5.0**, lo instala, comprueba sus archivos
+y muestra **Jugar**. Al volver a abrir el launcher, reconoce y verifica la instalación.
+No necesitas instalar Node.js ni descargar manualmente las carpetas del juego.
+
+[Notas y descargas del Launcher 0.4.2](https://github.com/PabloCarta/pablo-downloads/releases/tag/v0.4.2).
+
+| Sistema | Descarga del launcher |
+| --- | --- |
+| Windows x64 | [PabloLauncher-0.4.2-Windows-x64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/v0.4.2/PabloLauncher-0.4.2-Windows-x64.zip) |
+| macOS Apple Silicon | [PabloLauncher-0.4.2-macOS-arm64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/v0.4.2/PabloLauncher-0.4.2-macOS-arm64.zip) |
+| macOS Intel | [PabloLauncher-0.4.2-macOS-x64.zip](https://github.com/PabloCarta/pablo-downloads/releases/download/v0.4.2/PabloLauncher-0.4.2-macOS-x64.zip) |
+| Linux x64 | [PabloLauncher-0.4.2-Linux-x86_64.AppImage](https://github.com/PabloCarta/pablo-downloads/releases/download/v0.4.2/PabloLauncher-0.4.2-Linux-x86_64.AppImage) |
+| Linux x64, alternativa | [PabloLauncher-0.4.2-Linux-x64.tar.gz](https://github.com/PabloCarta/pablo-downloads/releases/download/v0.4.2/PabloLauncher-0.4.2-Linux-x64.tar.gz) |
+
+### Descargar el juego desde el launcher
+
+1. Descarga y extrae el paquete completo del launcher de tu sistema.
+2. Abre **PABLO Launcher**. En Linux AppImage, dale permiso de ejecución.
+3. En Inicio, pulsa **Descargar juego 0.5.0**.
+4. En Descargas verás el progreso real, con pausa y reanudación. Después se muestra
+   **Instalando** y la comprobación de los archivos.
+5. Cuando aparezca **Jugar**, púlsalo para abrir el ejecutable del creativo.
+   El juego puede seguir abierto si cierras el launcher.
+
+La descarga inicial requiere Internet. Una instalación completa se puede abrir
+sin conexión. Si falta o cambia un archivo, el launcher ofrece **Reparar juego**;
+una reparación puede reutilizar el paquete descargado si sigue íntegro.
+Los temas y el acceso de Discord del launcher se conservan. El creativo
+individual no exige Discord y todavía no incorpora partidas multijugador.
+
+**Launcher 0.4.1 sigue descargando Creativo 0.1.0.** Para este recorrido instala
+**Launcher 0.4.2**. La actualización del launcher se descarga manualmente.
+El paquete del juego se descarga aparte; no está incluido dentro del launcher.
+
 ## PABLO Creativo 0.5.0 — inventario y revisión visual
 
 Juego individual desarrollado con código y recursos propios para recrear las
@@ -78,55 +114,7 @@ geometría y raycasts reales; renderizador, Canvas y captura de ratón simulados
 No se ha probado una sesión gráfica real con GPU ni medido FPS. Los paquetes
 incluyen todos sus recursos y las huellas SHA256 de descarga.
 
-El requisito de descargar el ejecutable completo, detectar que está instalado
-y abrirlo desde el launcher queda registrado para la siguiente etapa indicada
-por el propietario. Esta entrega se abre directamente.
-
-## PABLO Launcher 0.4.1 — descarga separada y creativo anterior
-
-El launcher continúa disponible en
-[PABLO Launcher 0.4.1](https://github.com/PabloCarta/pablo-downloads/releases/tag/v0.4.1)
-para Windows x64, Linux x64, macOS Apple Silicon y macOS Intel.
-
-**Launcher 0.4.1 sigue descargando Creativo 0.1.0.** Ese paquete anterior permite
-explorar y construir; no incluye las mejoras visuales, las armas ni el reto
-descritos arriba para 0.5.0. Para jugar a 0.5.0, utiliza una de las seis descargas
-directas de esta página. La integración de esta entrega en el launcher será
-una actualización posterior.
-
-Para utilizar el creativo anterior desde el launcher:
-
-1. Descarga y extrae el paquete completo de **PABLO Launcher 0.4.1** para tu
-   sistema. En Linux también puedes usar el AppImage con permiso de ejecución.
-2. Abre PABLO Launcher y, en Inicio, pulsa **Descargar creativo**.
-3. La sección Descargas muestra el progreso real y permite pausar o reanudar.
-4. Cuando estén todos los archivos descargados y verificados, pulsa **Jugar en
-   solitario**.
-5. Entra en tu isla. Las construcciones se guardan en tu ordenador.
-
-El archivo `.pablogame` de
-[Creativo 0.1.0](https://github.com/PabloCarta/pablo-downloads/releases/tag/creative-v0.1.0)
-lo utiliza el launcher; no se abre directamente con doble clic. La primera
-descarga requiere Internet. Las partidas individuales posteriores pueden
-utilizar el juego ya instalado sin conexión.
-
-### Controles del creativo 0.1.0 integrado en el launcher
-
-| Acción | Control |
-| --- | --- |
-| Moverse y mirar | WASD y ratón |
-| Saltar / correr | Espacio / Mayúsculas |
-| Activar vuelo | F |
-| Subir / bajar en vuelo | Espacio / Control |
-| Pared / suelo / rampa | 1 / 2 / 3 |
-| Girar / cambiar material | R / M |
-| Colocar / retirar pieza | Clic izquierdo / clic derecho |
-| Pausar | Esc |
-
-El creativo individual no exige iniciar sesión. Si Discord ya está conectado
-en el launcher, puede utilizar el nombre visible del perfil. Las cuentas y los
-grupos de Discord son funciones distintas de una partida multijugador: tener
-una cuenta o un grupo no implica que haya un servidor de partidas activo.
+El launcher 0.4.2 permite descargar, instalar y abrir estos mismos paquetes nativos 0.5.0. También puedes utilizar las descargas directas anteriores sin launcher.
 
 ## Compatibilidad y firmas
 
