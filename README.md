@@ -1,10 +1,10 @@
-# Dieblo Launcher · Descargas
+# Deiblo Launcher · Descargas
 
-**Dieblo Launcher** es el nuevo nombre de PABLO Client. El repositorio de descargas sigue siendo público; el código de desarrollo permanece privado.
+**Deiblo Launcher** es el nuevo nombre de PABLO Client. El repositorio de descargas sigue siendo público; el código de desarrollo permanece privado.
 
 ## Versión 0.6.6 — en preparación
 
-Nueva marca, dirección de comunidad incorporada, espera de arranque del servidor gratuito y diagnóstico local de bloqueos de controladores de Windows. **Los nuevos instaladores todavía no están publicados**. La VPN y el acceso al juego histórico siguen pendientes de validación. No se distribuye el código fuente ni se han renombrado artificialmente binarios anteriores.
+Nueva marca Deiblo Launcher, dirección de comunidad incorporada, espera de arranque del servidor gratuito y diagnóstico local de bloqueos de controladores de Windows. **Los nuevos instaladores todavía no están publicados**. La VPN y el acceso al juego histórico siguen pendientes de validación. No se distribuye el código fuente ni se han renombrado artificialmente binarios anteriores.
 
 ## Descargar la versión disponible: PABLO Client 0.6.5
 
