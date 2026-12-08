@@ -1,69 +1,53 @@
-# PABLO · Descargas
+# Dieblo Launcher · Descargas
 
-[**Descargar la última versión de PABLO Client**](https://github.com/PabloCarta/pablo-downloads/releases/latest)
+**Dieblo Launcher** es el nuevo nombre de PABLO Client. El repositorio de descargas sigue siendo público; el código de desarrollo permanece privado.
 
-## PABLO Client 0.6.3 · Fortnite 17.30
+## Versión 0.6.6 — en preparación
 
-Última versión publicada del launcher. Compilación experimental para cinco plataformas, generada desde una misma revisión privada y con siete paquetes de distribución.
+Nueva marca, dirección de comunidad incorporada, espera de arranque del servidor gratuito y diagnóstico local de bloqueos de controladores de Windows. **Los nuevos instaladores todavía no están publicados**. La VPN y el acceso al juego histórico siguen pendientes de validación. No se distribuye el código fuente ni se han renombrado artificialmente binarios anteriores.
+
+## Descargar la versión disponible: PABLO Client 0.6.5
+
+[Ver los paquetes y notas de la versión 0.6.5](https://github.com/PabloCarta/pablo-downloads/releases/tag/client-v0.6.5) (experimental).
 
 | Sistema | Descarga |
 | --- | --- |
-| Windows x64 | [ZIP](https://github.com/PabloCarta/pablo-downloads/releases/download/client-v0.6.3/PabloClient-17.30-0.6.3-Windows-x64.zip) |
-| macOS Apple Silicon (ARM64) | [ZIP](https://github.com/PabloCarta/pablo-downloads/releases/download/client-v0.6.3/PabloClient-17.30-0.6.3-macOS-arm64.zip) |
-| macOS Intel (x64) | [ZIP](https://github.com/PabloCarta/pablo-downloads/releases/download/client-v0.6.3/PabloClient-17.30-0.6.3-macOS-x64.zip) |
-| Linux Intel/AMD (x64) | [AppImage](https://github.com/PabloCarta/pablo-downloads/releases/download/client-v0.6.3/PabloClient-17.30-0.6.3-Linux-x86_64.AppImage) · [TAR.GZ](https://github.com/PabloCarta/pablo-downloads/releases/download/client-v0.6.3/PabloClient-17.30-0.6.3-Linux-x64.tar.gz) |
-| Linux ARM64 | [AppImage](https://github.com/PabloCarta/pablo-downloads/releases/download/client-v0.6.3/PabloClient-17.30-0.6.3-Linux-arm64.AppImage) · [TAR.GZ](https://github.com/PabloCarta/pablo-downloads/releases/download/client-v0.6.3/PabloClient-17.30-0.6.3-Linux-arm64.tar.gz) |
-
-[Notas de la versión 0.6.3](https://github.com/PabloCarta/pablo-downloads/releases/tag/client-v0.6.3).
+| Windows x64 | [ZIP](https://github.com/PabloCarta/pablo-downloads/releases/download/client-v0.6.5/PabloClient-0.6.5-Windows-x64.zip) |
+| macOS Apple Silicon ARM64 | [ZIP](https://github.com/PabloCarta/pablo-downloads/releases/download/client-v0.6.5/PabloClient-0.6.5-macOS-arm64.zip) |
+| macOS Intel x64 | [ZIP](https://github.com/PabloCarta/pablo-downloads/releases/download/client-v0.6.5/PabloClient-0.6.5-macOS-x64.zip) |
+| Linux Intel/AMD x64 | [AppImage](https://github.com/PabloCarta/pablo-downloads/releases/download/client-v0.6.5/PabloClient-0.6.5-Linux-x86_64.AppImage) · [TAR.GZ](https://github.com/PabloCarta/pablo-downloads/releases/download/client-v0.6.5/PabloClient-0.6.5-Linux-x64.tar.gz) |
+| Linux ARM64 | [AppImage](https://github.com/PabloCarta/pablo-downloads/releases/download/client-v0.6.5/PabloClient-0.6.5-Linux-arm64.AppImage) · [TAR.GZ](https://github.com/PabloCarta/pablo-downloads/releases/download/client-v0.6.5/PabloClient-0.6.5-Linux-arm64.tar.gz) |
 
 ### Instalación y alcance
 
-En Windows y macOS, extrae el ZIP completo y abre PABLO Client. En Linux, utiliza el AppImage con permisos de ejecución o extrae el TAR.GZ y abre el ejecutable `pablo-client`. Según la distribución, AppImage puede necesitar FUSE. El paquete incluye 7-Zip para la arquitectura correspondiente y no requiere instalar Node.js.
+En Windows y macOS, extrae el ZIP completo. En Linux, utiliza el AppImage con permisos de ejecución o extrae el TAR.GZ y abre el ejecutable `pablo-client`. Según la distribución, AppImage puede necesitar FUSE.
 
-El programa gestiona una copia local del cliente histórico y verifica su coincidencia con un catálogo comunitario. Utiliza únicamente archivos de procedencia legítima que tengas autorización para usar. Los archivos del juego no forman parte del paquete de distribución.
+La aplicación gestiona builds locales. Utiliza únicamente archivos legítimos que estés autorizado a usar. Los archivos originales del juego no forman parte del paquete. El launcher nativo no garantiza compatibilidad del juego histórico, anticheat, lobby, Creativo ni partidas. Windows y macOS pueden mostrar advertencias por las firmas de desarrollo; no desactives protecciones del sistema.
 
-- **Windows:** se solicita el arranque normal del ejecutable Windows; el juego no está validado.
-- **macOS ARM64 e Intel:** CrossOver o Wine debe instalarse por separado. La verificación de archivos de contenido puede reutilizar resultados dentro de una misma sesión en la instalación gestionada; los ejecutables se vuelven a verificar. Se ha observado un HTTP 403 al solicitar el módulo Wine64 de Easy Anti-Cheat.
-- **Linux x64 y ARM64:** la aplicación permite gestionar y verificar los archivos. No está habilitado el arranque de Fortnite.
+### Comunidad
 
-La compilación de las cinco plataformas ha terminado correctamente, con pruebas automatizadas y comprobaciones de apertura del launcher en macOS y Linux. No se han validado el lobby, el modo Creativo histórico ni las partidas. PABLO no sustituye los controles de seguridad del juego.
+En la 0.6.5 puedes configurar manualmente la dirección de servidor de grupos en Ajustes: `https://pablo-community.onrender.com`. Después inicia sesión con Discord y usa Grupos. El propietario ha comprobado el endpoint de salud de la comunidad; la conexión entre jugadores no se ha validado de extremo a extremo. Es un servicio de comunidad, no una VPN ni un servidor de partidas.
 
 ### SHA-256 de los siete paquetes publicados
 
 | Archivo | SHA-256 |
 | --- | --- |
-| PabloClient-17.30-0.6.3-Windows-x64.zip | `37f48fe162874930838fdbfffbd6b74300d4b2a6d1367827b52a5e3055389751` |
-| PabloClient-17.30-0.6.3-macOS-arm64.zip | `2fc1a5285602df209515f2d209559d439dee3199211acacf8310f81e27653408` |
-| PabloClient-17.30-0.6.3-macOS-x64.zip | `ca58d5f08d493aa4acb570993f4490bc82414551684fd28aa3199152b4c67d14` |
-| PabloClient-17.30-0.6.3-Linux-x86_64.AppImage | `29dc331416637e358828f130fd42146408968099fbbb5f553ba33df3f392ff09` |
-| PabloClient-17.30-0.6.3-Linux-x64.tar.gz | `dcb194db5c6e93bcddb8e98edcca8fe61c05df7e39e262112fe24e7965fd7fa9` |
-| PabloClient-17.30-0.6.3-Linux-arm64.AppImage | `4e368f2484e47a6c08202d07d4800697c392e332ea10aa70c1333c0fca2e3378` |
-| PabloClient-17.30-0.6.3-Linux-arm64.tar.gz | `b0a91518f53de5592953cc10e22c900613f670bf232300fec68ff64a43f6d39b` |
+| PabloClient-0.6.5-Linux-arm64.AppImage | `6a765cdbd0e41ea47d4f2aa42116732431fc127191db7f8f0c69ef44873a4499` |
+| PabloClient-0.6.5-Linux-arm64.tar.gz | `efeb2ad13e0b3b9433e52ca990ec886adc3ebbc0d4734c0e2dcab31db31a75ab` |
+| PabloClient-0.6.5-Linux-x64.tar.gz | `7a6b467da7ac1bb68b3e38b5d173fe28d3e3531f21e5844b18041956013bad13` |
+| PabloClient-0.6.5-Linux-x86_64.AppImage | `6ae3b75d57d027a9292ccb8aaf3f52b2051adcbbec3bdf4b952283dc590810af` |
+| PabloClient-0.6.5-macOS-arm64.zip | `4c205adf2d7632fe395f35f14fc1f8db1de64569e0cd437fe738390913de5ed6` |
+| PabloClient-0.6.5-macOS-x64.zip | `722735b4606999275f0b7931a599e718b916dff67083cccfe37335ef3060d0dc` |
+| PabloClient-0.6.5-Windows-x64.zip | `387c2dc64f88ee4e7bfe78308c4ef23981b783eff7be9e401b7f8ff531f3b494` |
+
+### Verificación
+
+macOS ARM64: pruebas de inicio del launcher completadas. macOS Intel, Windows x64 y ambas arquitecturas Linux: paquetes comprobados, sin prueba gráfica nativa completa documentada para esta release. No se ha validado el juego histórico.
 
 ## Versiones anteriores
 
-- [PABLO Client 0.6.2](https://github.com/PabloCarta/pablo-downloads/releases/tag/client-v0.6.2): Windows x64 y macOS ARM64.
-- [PABLO Launcher 0.4.2](https://github.com/PabloCarta/pablo-downloads/releases/tag/v0.4.2): generación anterior destinada al juego propio. Depende de los paquetes de su generación; no equivale a compatibilidad de Fortnite 17.30.
-
-## Compatibilidad y firmas
-
-Las versiones actuales son experimentales. Windows no dispone de certificado de editor. Las compilaciones de macOS utilizan firma ad hoc, sin notarización ni Developer ID; revisa cualquier advertencia del sistema y la procedencia del paquete. Consulta las notas de cada release.
+[0.6.3](https://github.com/PabloCarta/pablo-downloads/releases/tag/client-v0.6.3) · [0.6.2](https://github.com/PabloCarta/pablo-downloads/releases/tag/client-v0.6.2) · [Todas las versiones](https://github.com/PabloCarta/pablo-downloads/releases)
 
 ## Código y licencias
 
-
-El código de desarrollo se mantiene en un **repositorio privado**. Este
-repositorio contiene documentación, licencias y versiones empaquetadas para
-descargar. Los archivos automáticos **Source code (zip)** y **Source code
-(tar.gz)** que GitHub añade a Releases corresponden únicamente a los documentos
-y las licencias de este repositorio de distribución: no contienen el código
-fuente del juego ni del launcher y no son los paquetes que debes instalar.
-
-El código propio se distribuye como software propietario según
-[LICENSE](LICENSE). Los componentes de terceros conservan sus licencias en
-[THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) y en los avisos de cada paquete.
-Publicar una descarga no concede permiso para modificar este repositorio ni
-para redistribuir versiones modificadas del código propio.
-
-El propietario publica las actualizaciones. No se incluyen credenciales de
-GitHub ni de Discord en los archivos de distribución. Las sumas SHA-256 de la versión actual figuran arriba.
+Código de desarrollo privado. Los archivos automáticos Source code que GitHub añade a las releases solo corresponden a este repositorio de distribución y no son los instaladores. Consulta [LICENSE](LICENSE) y [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). No se incluyen credenciales de GitHub o Discord en las descargas.
